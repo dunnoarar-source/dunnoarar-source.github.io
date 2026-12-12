@@ -165,7 +165,7 @@
 
     <div class="summary-box">
       <strong>重點摘要 / Key Summary：</strong>
-      SplitCast 採用<strong>本機優先（Local-First）</strong>架構。開發者伺服器不會收集、儲存、監控或出售您的相機畫面、麥克風音訊、螢幕錄影內容或第三方平台密碼。所有 PRO 訂閱交易均透過 <strong>Google Play Billing</strong> 安全處理；第三方網站/直播平台登入均由您直接與該平台連線完成。
+      SplitCast 採用<strong>本機優先（Local-First）</strong>架構。開發者伺服器不會收集、儲存、監控或出售您的相機畫面、麥克風音訊、螢幕錄影內容或第三方平台密碼。免費版內含 <strong>Google AdMob</strong> 廣告（訂閱 SplitCast PRO 後自動全面關閉廣告）；所有 PRO 訂閱交易均透過 <strong>Google Play Billing</strong> 安全處理。
     </div>
 
     <!-- ==================== TRADITIONAL CHINESE ==================== -->
@@ -216,6 +216,11 @@
             <td>驗證 SplitCast PRO 月費（<code>splitcast_pro_monthly</code>）或年費（<code>splitcast_pro_yearly</code>）訂閱授權狀態（例如解鎖移除浮水印與進階功能）。</td>
             <td>交易與付款方式由 <strong>Google Play</strong> 處理；本應用程式僅透過 Google Play Billing API 查詢有效訂閱狀態。</td>
           </tr>
+          <tr>
+            <td><strong>廣告識別碼與裝置資訊（Google AdMob / <code>AD_ID</code>）</strong></td>
+            <td>向免費版使用者顯示橫幅（Banner）、插頁（Interstitial）及自願觀看的激勵影片（Rewarded）廣告，並進行廣告效能衡量與反詐欺偵測。訂閱 SplitCast PRO 後不顯示廣告。</td>
+            <td>由 <strong>Google LLC（Google AdMob）</strong> 透過加密連線直接處理；開發者伺服器不儲存您的廣告 ID。您可於 Android 系統設定重置或停用廣告個人化。</td>
+          </tr>
         </tbody>
       </table>
 
@@ -228,8 +233,9 @@
       </ul>
 
       <h3>3. 資料分享與第三方服務類型</h3>
-      <p><strong>我們不會向任何廣告商、資料經紀商或第三方出售您的個人資料。</strong>本應用程式亦<strong>不包含第三方廣告 SDK</strong>。在您使用特定功能時，資料僅可能直接傳送給以下類型之第三方服務提供者：</p>
+      <p><strong>我們不會向任何資料經紀商出售您的個人資料。</strong>在您使用免費版廣告或特定功能時，資料僅可能直接傳送給以下類型之第三方服務提供者：</p>
       <ul>
+        <li><strong>行動廣告服務提供者（Google LLC / Google AdMob）</strong>：免費版應用程式整合 Google Mobile Ads SDK（AdMob），可能會依 <a href="https://policies.google.com/technologies/ads" target="_blank" rel="noopener noreferrer">Google 廣告私隱政策</a> 收集或處理 Android 廣告識別碼（Advertising ID / <code>AD_ID</code>）、大略裝置資訊與廣告互動診斷資料，用於提供廣告、頻率上限與防止無效點擊。您可隨時於 Android「設定 → Google → 廣告」管理或重置廣告 ID，或訂閱 SplitCast PRO 移除廣告。</li>
         <li><strong>應用程式商店付款處理商（Google LLC / Google Play Billing）</strong>：當您訂閱或恢復 SplitCast PRO 時，付款資訊、帳單與訂閱狀態係由 Google Play 依 <a href="https://policies.google.com/privacy" target="_blank" rel="noopener noreferrer">Google 私隱權政策</a> 直接處理。我們絕不會取得或儲存您的信用卡號碼或銀行帳戶資訊。</li>
         <li><strong>您主動連線的第三方網站與直播平台</strong>：當您透過分屏視窗登入或推流至 YouTube、Instagram、Facebook、TikTok、TradingView、MT4/MT5、Telegram 或其他自訂網址時，該連線係由您的裝置直接與相關第三方平台建立，並受各該平台之私隱權政策與服務條款規範。</li>
       </ul>
@@ -302,6 +308,11 @@
             <td>Verifies active SplitCast PRO monthly (<code>splitcast_pro_monthly</code>) or yearly (<code>splitcast_pro_yearly</code>) subscriptions to unlock watermark removal and PRO features.</td>
             <td>Payments are handled exclusively by <strong>Google Play</strong>; the App only checks purchase entitlement via Google Play Billing APIs.</td>
           </tr>
+          <tr>
+            <td><strong>Advertising ID &amp; Diagnostics (Google AdMob / <code>AD_ID</code>)</strong></td>
+            <td>Serves Banner, Interstitial, and voluntary Rewarded Video ads to free-tier users, measures ad performance, and prevents ad fraud. Ads are disabled for SplitCast PRO subscribers.</td>
+            <td>Processed directly by <strong>Google LLC (Google AdMob)</strong> over encrypted HTTPS; never stored on developer servers. You may reset or opt out of personalized ads in Android Settings.</td>
+          </tr>
         </tbody>
       </table>
 
@@ -314,8 +325,9 @@
       </ul>
 
       <h3>3. Data Sharing and Categories of Third Parties</h3>
-      <p><strong>We do not sell, rent, or trade your personal data, and SplitCast contains no third-party advertising SDKs.</strong> Depending on the features you choose to use, data may be transmitted directly from your device to the following categories of third parties:</p>
+      <p><strong>We do not sell your personal data to data brokers.</strong> Depending on whether you use the ad-supported free tier or specific features, data may be transmitted directly from your device to the following categories of third parties:</p>
       <ul>
+        <li><strong>Advertising Provider (Google LLC / Google AdMob)</strong>: The free version integrates the Google Mobile Ads SDK (AdMob), which may collect or process the Android Advertising ID (<code>AD_ID</code>), coarse device/app diagnostics, and ad interaction metrics in accordance with <a href="https://policies.google.com/technologies/ads" target="_blank" rel="noopener noreferrer">Google Advertising Privacy Policies</a> to serve ads, cap frequency, and prevent fraud. You can reset or limit ad personalization in Android Settings → Google → Ads, or subscribe to SplitCast PRO for an ad-free experience.</li>
         <li><strong>App Store Payment Processor (Google LLC / Google Play Billing)</strong>: All SplitCast PRO subscription payments, billing details, and cancellations are processed directly by Google Play under the <a href="https://policies.google.com/privacy" target="_blank" rel="noopener noreferrer">Google Privacy Policy</a>. We never access or store your payment card details.</li>
         <li><strong>User-Selected Third-Party Platforms &amp; Websites</strong>: When you sign into or broadcast to external services (such as YouTube, Instagram, Facebook, TikTok, TradingView, MT4/MT5, Telegram, or custom URLs) inside SplitCast, your device connects directly to those providers subject to their respective privacy policies.</li>
       </ul>
